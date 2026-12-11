@@ -6,7 +6,7 @@
   status: unique
   summary: Laziest senior dev in the room
   maintainers:
-    - t2@t2-project.org
+    - rene@exactco.de
   licenses:
     - MIT
   categories:
