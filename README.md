@@ -14,14 +14,14 @@ x install ponytail
 
 ## Code insight
 
-Total: **15,416** lines of code across **79** files in the top 5 languages.
+Total: **17,587** lines of code across **79** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 9,567 | 945 | 874 | 55 |
+| JavaScript | 11,735 | 1,037 | 909 | 55 |
 | Python | 2,700 | 196 | 180 | 7 |
 | Tsx | 1,456 | 42 | 78 | 2 |
-| TypeScript | 1,074 | 25 | 48 | 4 |
+| TypeScript | 1,077 | 25 | 48 | 4 |
 | Svg | 265 | 4 | 7 | 11 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **15,416** lines of code across **79** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.4.0` (2026-12-12)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 212,989 · **Forks**: 12,800 · **Open issues**: 600 · **Contributors**: 137
+- **Stars**: 213,857 · **Forks**: 12,690 · **Open issues**: 605 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 351 · **Open PRs**: 211 · **Closed issues**: 443 · **Open issues**: 157 · **Commits**: 395
+- **Releases**: 31 · **Merged PRs**: 352 · **Open PRs**: 225 · **Closed issues**: 443 · **Open issues**: 162 · **Commits**: 396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 22 | 91 | 33 | 67 | 26 |
-| last60d | 2026-10-15 | 5 | 46 | 205 | 73 | 152 | 32 |
-| 90d | 2026-09-15 | 15 | 130 | 211 | 135 | 157 | 170 |
-| last180d | 2026-06-17 | 22 | 293 | 211 | 389 | 157 | 276 |
-| 360d | 2025-12-19 | 31 | 351 | 211 | 443 | 157 | 386 |
-| last720d | 2024-12-24 | 31 | 351 | 211 | 443 | 157 | 395 |
+| 30d | 2026-11-15 | 1 | 23 | 105 | 33 | 70 | 27 |
+| last60d | 2026-10-16 | 5 | 39 | 217 | 68 | 154 | 33 |
+| 90d | 2026-09-16 | 15 | 129 | 224 | 134 | 162 | 171 |
+| last180d | 2026-06-18 | 22 | 278 | 224 | 373 | 162 | 277 |
+| 360d | 2025-12-20 | 31 | 352 | 224 | 443 | 162 | 387 |
+| last720d | 2024-12-25 | 31 | 352 | 224 | 443 | 162 | 396 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ponytail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:29:07Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:22:49Z._
