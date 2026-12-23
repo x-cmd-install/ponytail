@@ -37,22 +37,22 @@ Total: **17,587** lines of code across **79** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 217,933 · **Forks**: 12,866 · **Open issues**: 628 · **Contributors**: 137
+- **Stars**: 218,462 · **Forks**: 12,918 · **Open issues**: 629 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 352 · **Open PRs**: 266 · **Closed issues**: 443 · **Open issues**: 185 · **Commits**: 396
+- **Releases**: 31 · **Merged PRs**: 352 · **Open PRs**: 269 · **Closed issues**: 442 · **Open issues**: 187 · **Commits**: 396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 18 | 113 | 14 | 60 | 24 |
-| last60d | 2026-10-23 | 2 | 30 | 216 | 50 | 149 | 33 |
-| 90d | 2026-09-23 | 15 | 125 | 266 | 122 | 185 | 171 |
-| last180d | 2026-06-25 | 18 | 224 | 266 | 325 | 185 | 242 |
-| 360d | 2025-12-27 | 31 | 352 | 266 | 443 | 185 | 387 |
-| last720d | 2025-01-01 | 31 | 352 | 266 | 443 | 185 | 396 |
+| 30d | 2026-11-23 | 1 | 18 | 113 | 14 | 59 | 24 |
+| last60d | 2026-10-24 | 2 | 30 | 210 | 50 | 141 | 33 |
+| 90d | 2026-09-24 | 15 | 123 | 269 | 120 | 187 | 171 |
+| last180d | 2026-06-26 | 18 | 221 | 269 | 317 | 187 | 242 |
+| 360d | 2025-12-28 | 31 | 352 | 269 | 442 | 187 | 387 |
+| last720d | 2025-01-02 | 31 | 352 | 269 | 442 | 187 | 396 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ponytail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:32:44Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:41:26Z._
